@@ -1,0 +1,91 @@
+{
+  "friendship_status": {
+    "following": false,
+    "blocking": false,
+    "is_feed_favorite": false,
+    "outgoing_request": false,
+    "followed_by": false,
+    "incoming_request": false,
+    "is_restricted": false,
+    "is_bestie": false,
+    "muting": false,
+    "is_muting_reel": false
+  },
+  "gating": null,
+  "fbid_v2": "17841402009475932",
+  "is_memorialized": false,
+  "is_private": false,
+  "has_story_archive": null,
+  "is_coppa_enforced": false,
+  "supervision_info": null,
+  "is_regulated_c18": false,
+  "regulated_news_in_locations": [],
+  "bio_links": [],
+  "linked_fb_info": null,
+  "text_post_app_badge_label": null,
+  "show_text_post_app_badge": false,
+  "username": "tanishaa.dw",
+  "pk": "2047458982",
+  "live_broadcast_visibility": null,
+  "live_broadcast_id": null,
+  "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/556450061_18499741513066983_4675864077032577562_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QFK98yDAgvjOm0-Y45o_hCpkCiyh8c5DdaPXyEvNhs-6IoRd7S_0EOGilaz1Bq4_24&_nc_ohc=D3Wc1j6LGcQQ7kNvwHENZks&_nc_gid=vnqdCMPB3gntuShWew_80w&edm=ALGbJPMBAAAA&ccb=7-5&oh=00_AfpzP8x9HSF3IcPDM6xtsM08MhQBgrzmonJN8Bi5e_E2Kw&oe=696462F9&_nc_sid=7d3ac5",
+  "hd_profile_pic_url_info": {
+    "url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/556450061_18499741513066983_4675864077032577562_n.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QFK98yDAgvjOm0-Y45o_hCpkCiyh8c5DdaPXyEvNhs-6IoRd7S_0EOGilaz1Bq4_24&_nc_ohc=D3Wc1j6LGcQQ7kNvwHENZks&_nc_gid=vnqdCMPB3gntuShWew_80w&edm=ALGbJPMBAAAA&ccb=7-5&oh=00_Afp_rP0Np9uFM8GMaYdrJGdxEl_BhZVwp4hCY_2UwCn5DA&oe=696462F9&_nc_sid=7d3ac5"
+  },
+  "is_unpublished": false,
+  "latest_reel_media": 1767786941,
+  "has_profile_pic": null,
+  "profile_pic_genai_tool_info": [],
+  "biography": "@purplethoughtsind",
+  "full_name": "tanishaa",
+  "is_verified": false,
+  "show_account_transparency_details": true,
+  "account_type": 3,
+  "follower_count": 122681,
+  "mutual_followers_count": 0,
+  "profile_context_links_with_user_ids": [],
+  "profile_context_facepile_users": [],
+  "address_street": "",
+  "city_name": "",
+  "is_business": false,
+  "zip": "",
+  "biography_with_entities": {
+    "entities": [
+      {
+        "hashtag": null,
+        "user": {
+          "username": "purplethoughtsind",
+          "id": "5968547886"
+        }
+      }
+    ]
+  },
+  "category": "",
+  "should_show_category": false,
+  "is_ring_creator": false,
+  "show_ring_award": false,
+  "ring_creator_metadata": {
+    "profile_background_color": null
+  },
+  "account_badges": [],
+  "ai_agent_type": null,
+  "external_lynx_url": null,
+  "external_url": "",
+  "pronouns": [],
+  "transparency_label": null,
+  "transparency_product": null,
+  "hide_creator_marketplace_badge": false,
+  "id": "2047458982",
+  "has_chaining": true,
+  "remove_message_entrypoint": false,
+  "is_embeds_disabled": false,
+  "is_cannes": false,
+  "is_professional_account": null,
+  "following_count": 868,
+  "media_count": 124,
+  "total_clips_count": 1,
+  "latest_besties_reel_media": 0,
+  "reel_media_seen_timestamp": null,
+  "email_from_biography": [],
+  "phone_from_biography": []
+}
