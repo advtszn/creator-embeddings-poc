@@ -1,65 +1,41 @@
-import { MemoriesAIUtils } from "./memories_ai.utils";
+import { TwelveLabsAnalyzeReelStrategy } from "./utils/analyze_reel_strategy";
 
-const memoriesAiUtils = new MemoriesAIUtils();
-
-/*
- * Upload reels
- */
-
-// const { reels }: ReelsData = JSON.parse(
-//   fs.readFileSync("./data/arunairr_reels.json").toString(),
-// );
-
-// const uploadData = await memoriesAiUtils.uploadReels(
-//   reels
-//     .map((reel) => `https://instagram.com/p/${reel.node.media.code}`)
-//     .slice(0, 5),
-// );
-
-// if (!uploadData.success) {
-//   console.error(uploadData.error);
-//   process.exit(0);
-// }
-
-// console.log(uploadData.data);
-
-/*
- * Get task status
- */
-
-// const statusData = await memoriesAiUtils.getTaskStatus(
-//   "3a09ba02-1801-4206-8a0c-c5ce5d1c020e_9f08a68a587c1c0336c3fb6a31db73c8",
-// );
-
-// if (!statusData.success) {
-//   console.error(statusData.error);
-//   process.exit(0);
-// }
-
-// console.log(statusData.data);
-
-/*
- * List videos
- */
-
-// const listData = await memoriesAiUtils.listVideos();
-
-// if (!listData.success) {
-//   console.error(listData.error);
-//   process.exit(0);
-// }
-
-// console.log(listData.data);
-
-/*
- * Analyze reels
- */
-
-const analysisData = await memoriesAiUtils.analyzeReels();
-
-if (!analysisData.success) {
-  console.error(analysisData.error);
-  process.exit(0);
+async function prompt(message: string): Promise<string> {
+  process.stdout.write(message);
+  for await (const line of console) {
+    return line.trim();
+  }
+  return "";
 }
 
-console.log(analysisData.data);
+async function main() {
+  console.log("=== Creator Reel Analyzer ===\n");
+
+  const username = await prompt("Enter Instagram username: ");
+
+  if (!username) {
+    console.error("Username is required");
+    process.exit(1);
+  }
+
+  console.log(`\nStarting analysis for @${username}...\n`);
+
+  const strategy = new TwelveLabsAnalyzeReelStrategy();
+  const result = await strategy.run(username);
+
+  if (!result.success) {
+    console.error(`\nError: ${result.error}`);
+    process.exit(1);
+  }
+
+  console.log("\n=== Analysis Complete ===\n");
+  console.log("Niche Summary:");
+  console.log(result.data.nicheSummary);
+  console.log("\nStyle Summary:");
+  console.log(result.data.styleSummary);
+  console.log("\nTarget Audience Summary:");
+  console.log(result.data.targetAudienceSummary);
+  console.log(`\nResults saved to ./data/${username}/`);
+}
+
+main();

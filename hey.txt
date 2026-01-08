@@ -1,0 +1,8 @@
+define a strategy interface in @src/types.ts which goes over the steps of the workflow, the workflow is:
+  - get user account data -> instagramScraperUtils.getAccountInfo()
+  - get user's reels -> instagramScraperUtils.getAccountReels()
+  - get the first reel's data (first in the getAccountReels' received data's order) -> instagramScraperUtils.getReelData()
+  - upload the first reel to twelvelabs (using the video_url from reel's data) -> twelvelabsUtils.uploadVideoFromUrl()
+  - analyze that reel (using videoId from uploadVideoFromUrl) -> twelvelabsUtils.analyzeReel()
+
+store the output of account data, reels data, reel data and analyze reel data in the namespace similar to how it is currently stored in the data dir
