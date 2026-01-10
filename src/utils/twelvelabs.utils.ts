@@ -1,5 +1,5 @@
 import { TwelveLabs } from "twelvelabs-js";
-import type { Result, ReelAnalysis } from "../types";
+import type { ReelAnalysis, Result } from "../types";
 
 interface IndexInfo {
   id?: string;
