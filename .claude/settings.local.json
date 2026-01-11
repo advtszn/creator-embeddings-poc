@@ -7,7 +7,10 @@
       "Bash(bun remove:*)",
       "Bash(bun add:*)",
       "Bash(bun:*)",
-      "WebFetch(domain:docs.twelvelabs.io)"
+      "WebFetch(domain:docs.twelvelabs.io)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd batch Instagram scraper with API key rotation\n\n- Add batch_fetch.ts for scraping multiple creators with automatic API key rotation\n- Add fetch_single.ts for scraping individual creators\n- Refactor index.ts to fetch account info, reels list, and top 5 reel details\n- Add CREATORS.md to track creator processing status\n- Update .gitignore to exclude local files and scraped data\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)"
     ]
   }
 }
